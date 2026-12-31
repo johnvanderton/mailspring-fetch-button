@@ -1,6 +1,6 @@
 # Fetch All Mails (Mailspring Plugin)
 
-Adds a button in the top-right corner, next to the hamburger menu, to immediately fetch new emails from all accounts.
+Adds a button in the top-right corner to immediately fetch new emails from all accounts.
 
 ## Installation
 1. Extract the archive.
