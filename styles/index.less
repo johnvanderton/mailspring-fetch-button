@@ -1,0 +1,18 @@
+.sheet-toolbar .btn.item-fetch-all {
+  // Juste avant le menu burger, qui a l'ordre 10000.
+  order: 9999 /*rtl: -9999 */;
+
+  svg {
+    vertical-align: middle;
+  }
+
+  &.busy svg {
+    animation: mailspring-fetch-all-spin 1s linear infinite;
+  }
+}
+
+@keyframes mailspring-fetch-all-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
