@@ -1,16 +1,13 @@
-# Fetch All Mails (plugin Mailspring)
+# Fetch All Mails (Mailspring Plugin)
 
-Ajoute un bouton en haut à droite, à côté du menu burger,
-qui relève immédiatement les mails de tous les comptes.
+Adds a button in the top-right corner, next to the hamburger menu, to immediately fetch new emails from all accounts.
 
 ## Installation
-1. Dézipper l'archive.
-2. Dans Mailspring : menu Developer > Install a Plugin...
-3. Choisir le dossier `mailspring-fetch-all`.
+1. Extract the archive.
+2. In Mailspring, go to **Developer > Install a Plugin...**
+3. Select the `mailspring-fetch-all` folder.
 
-Pour une mise à jour, quitter complètement Mailspring puis le relancer après
-l'installation.
+To update the plugin, completely quit Mailspring and restart it after installation.
 
-## Désinstallation
-Supprimer le dossier `packages/mailspring-fetch-all` du dossier de
-configuration de Mailspring, puis redémarrer.
+## Uninstallation
+Delete the `packages/mailspring-fetch-all` folder from Mailspring's configuration directory, then restart the application.
