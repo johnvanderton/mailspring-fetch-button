@@ -4,6 +4,6 @@
   "version": "1.1.0",
   "description": "Button forr fetching all the email account",
   "main": "./lib/main",
-  "license": "GPL-3.0",
+  "license": "MIT",
   "engines": { "mailspring": "*" }
 }
