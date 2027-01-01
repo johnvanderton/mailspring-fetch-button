@@ -1,8 +1,8 @@
 {
   "name": "mailspring-fetch-all",
-  "displayName": "Fetching all Mails",
-  "version": "1.1.0",
-  "description": "Button forr fetching all the email account",
+  "displayName": "Fetching all email account(s)",
+  "version": "0.0.1",
+  "description": "Button for fetching all the email account(s)",
   "main": "./lib/main",
   "license": "MIT",
   "engines": { "mailspring": "*" }
