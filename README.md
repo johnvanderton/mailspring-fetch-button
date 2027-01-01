@@ -11,3 +11,7 @@ To update the plugin, completely quit Mailspring and restart it after installati
 
 ## Uninstallation
 Delete the `packages/mailspring-fetch-all` folder from Mailspring's configuration directory, then restart the application.
+
+## **License**
+
+Please read the ['LICENCE'](./LICENSE) file for more information.
